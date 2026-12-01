@@ -1,0 +1,9 @@
+{
+ "model": "eleven_v4",
+ "voices": { "narr": "Yk6Xue9DyUzaIwh4NkmP", "hero": "Ayvd8fDj52DfUWXZeAFe" },
+ "lines": {
+  "N0": { "who": "narr", "prompt": "[énergique] Phrase d'accroche…", "text": "Phrase d'accroche…", "cap": 0.3, "tempo": 1.1 },
+  "H1": { "who": "hero", "prompt": "[surpris] Hein ?!", "text": "Hein ?!", "cap": 0.3 },
+  "N1": { "who": "narr", "prompt": "[posé] Phrase de chute.", "text": "Phrase de chute.", "cap": 0.3, "tempo": 1.1 }
+ }
+}
